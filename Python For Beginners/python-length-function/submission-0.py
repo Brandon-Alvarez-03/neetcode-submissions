@@ -1,0 +1,17 @@
+def get_longer_word(word1: str, word2: str) -> str:
+    word_length = {
+        word1: len(word1),
+        word2: len(word2)
+    }
+
+    if word_length[word1] < word_length[word2]:
+        return word2
+    else:
+        return word1
+
+
+
+# do not modify below this line
+print(get_longer_word("yellow", "orange"))
+print(get_longer_word("red", "blue"))
+print(get_longer_word("green", "blue"))
